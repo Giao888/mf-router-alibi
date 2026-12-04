@@ -1,3 +1,7 @@
+"""The router's alibi, in one line — a make.fun entry.
+
+Writes the alibi line to entry.txt.
+"""
 import os
 
 TEXT = "I didn't drop the meeting — I saw your boss's face freeze mid-sentence and decided the call had peaked."
